@@ -1,0 +1,10 @@
+# name: play-cdn
+# source: sources/custom/play-cdn.json
+# note: default policy 'proxy'; override via force-policy in Quantumult X
+# desc: Google Play 下载负载 CDN 例外；必须排在 strict-isp 规则集之前，走普通代理防止双跳链卡顿。
+# rules: 4
+
+host-suffix, xn--ngstr-lra8j.com, proxy
+host-suffix, gvt1.com, proxy
+host-suffix, gvt2.com, proxy
+host, dl.google.com, proxy

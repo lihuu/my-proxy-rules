@@ -1,0 +1,8 @@
+# name: claude
+# source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Claude/Claude.list
+# note: default policy 'proxy'; override via force-policy in Quantumult X
+# rules: 3
+
+host, cdn.usefathom.com, proxy
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy

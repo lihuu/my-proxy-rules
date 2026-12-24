@@ -1,0 +1,23 @@
+# name: reject
+# source: sources/custom/reject.json
+# note: default policy 'reject'; override via force-policy in Quantumult X
+# desc: 屏蔽 / 去广告规则（当前为手写屏蔽域名，后续可挂接去广告上游列表）。
+# rules: 17
+
+host, galileotelemetry.tencent.com, reject
+host-suffix, wnacg.date, reject
+host-suffix, wnacg.ru, reject
+host-suffix, wn01.uk, reject
+host-suffix, wn02.cc, reject
+host-suffix, wn04.cc, reject
+host-suffix, wn03.cc, reject
+host-suffix, wn05.cc, reject
+host-suffix, ipfs.eu.org, reject
+host-suffix, js96110.com.cn, reject
+host-suffix, t66y.com, reject
+host-suffix, pornhub.com, reject
+host-suffix, wnacg.com, reject
+host-suffix, missav.ws, reject
+host-suffix, missav.com, reject
+host-suffix, missav.app, reject
+host-suffix, 4khd.com, reject

@@ -1,0 +1,9 @@
+# name: play-cdn
+# source: sources/custom/play-cdn.json
+# desc: Google Play 下载负载 CDN 例外；必须排在 strict-isp 规则集之前，走普通代理防止双跳链卡顿。
+# rules: 4
+
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN,dl.google.com

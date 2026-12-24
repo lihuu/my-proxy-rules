@@ -1,0 +1,22 @@
+# name: reject
+# source: sources/custom/reject.json
+# desc: 屏蔽 / 去广告规则（当前为手写屏蔽域名，后续可挂接去广告上游列表）。
+# rules: 17
+
+DOMAIN,galileotelemetry.tencent.com
+DOMAIN-SUFFIX,wnacg.date
+DOMAIN-SUFFIX,wnacg.ru
+DOMAIN-SUFFIX,wn01.uk
+DOMAIN-SUFFIX,wn02.cc
+DOMAIN-SUFFIX,wn04.cc
+DOMAIN-SUFFIX,wn03.cc
+DOMAIN-SUFFIX,wn05.cc
+DOMAIN-SUFFIX,ipfs.eu.org
+DOMAIN-SUFFIX,js96110.com.cn
+DOMAIN-SUFFIX,t66y.com
+DOMAIN-SUFFIX,pornhub.com
+DOMAIN-SUFFIX,wnacg.com
+DOMAIN-SUFFIX,missav.ws
+DOMAIN-SUFFIX,missav.com
+DOMAIN-SUFFIX,missav.app
+DOMAIN-SUFFIX,4khd.com

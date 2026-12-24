@@ -1,0 +1,20 @@
+{
+  "name": "downloads",
+  "description": "匿名大文件下载（Releases / LFS / Docker / npm / PyPI / crates / Maven / PyTorch），可按需指向低倍率节点。",
+  "rules": [
+    "DOMAIN,objects.githubusercontent.com",
+    "DOMAIN,github-releases.githubusercontent.com",
+    "DOMAIN,codeload.github.com",
+    "DOMAIN,cdn-lfs.huggingface.co",
+    "DOMAIN,cdn-lfs-us-1.hf.co",
+    "DOMAIN,cas-bridge.xethub.hf.co",
+    "DOMAIN,registry-1.docker.io",
+    "DOMAIN,production.cloudflare.docker.com",
+    "DOMAIN,registry.npmjs.org",
+    "DOMAIN,files.pythonhosted.org",
+    "DOMAIN,static.crates.io",
+    "DOMAIN,repo1.maven.org",
+    "DOMAIN,repo.maven.apache.org",
+    "DOMAIN-SUFFIX,download.pytorch.org"
+  ]
+}

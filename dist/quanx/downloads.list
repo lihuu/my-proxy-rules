@@ -1,0 +1,20 @@
+# name: downloads
+# source: sources/custom/downloads.json
+# note: default policy 'proxy'; override via force-policy in Quantumult X
+# desc: 匿名大文件下载（Releases / LFS / Docker / npm / PyPI / crates / Maven / PyTorch），可按需指向低倍率节点。
+# rules: 14
+
+host, objects.githubusercontent.com, proxy
+host, github-releases.githubusercontent.com, proxy
+host, codeload.github.com, proxy
+host, cdn-lfs.huggingface.co, proxy
+host, cdn-lfs-us-1.hf.co, proxy
+host, cas-bridge.xethub.hf.co, proxy
+host, registry-1.docker.io, proxy
+host, production.cloudflare.docker.com, proxy
+host, registry.npmjs.org, proxy
+host, files.pythonhosted.org, proxy
+host, static.crates.io, proxy
+host, repo1.maven.org, proxy
+host, repo.maven.apache.org, proxy
+host-suffix, download.pytorch.org, proxy

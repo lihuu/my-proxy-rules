@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.cache/
+
+# dist/ holds published rule sets committed by CI; override global gitignore.
+!dist/
+!dist/**

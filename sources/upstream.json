@@ -1,0 +1,47 @@
+{
+  "rule_sets": [
+    {
+      "name": "openai",
+      "tag": "OpenAI",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list",
+      "enabled": true
+    },
+    {
+      "name": "claude",
+      "tag": "Claude",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Claude/Claude.list",
+      "enabled": true
+    },
+    {
+      "name": "ai",
+      "tag": "AI",
+      "url": "https://raw.githubusercontent.com/limbopro/Profiles4limbo/main/AI_Platforms_qx.list",
+      "enabled": true
+    },
+    {
+      "name": "apple",
+      "tag": "Apple",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list",
+      "enabled": true
+    },
+    {
+      "name": "adblock-mobile",
+      "tag": "AWAvenue-Ads-Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list",
+      "default_policy": "reject",
+      "enabled": true
+    },
+    {
+      "name": "adblock-gateway",
+      "tag": "blackmatrix7/AdvertisingLite",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list",
+      "default_policy": "reject",
+      "enabled": true
+    }
+  ],
+  "geodata": {
+    "geosite_cn_url": "https://raw.githubusercontent.com/lihuu/Rules-For-Quantumult-X/main/Generated/RuleSets/e664d4515601/shadowrocket/geosite-cn.list",
+    "geoip_cn_url": "https://raw.githubusercontent.com/lihuu/Rules-For-Quantumult-X/main/Generated/RuleSets/e664d4515601/shadowrocket/geoip-cn.list",
+    "note": "仅给不支持 geosite.dat/geoip.dat 的端（如小火箭/QuanX）每日同步使用；DAE 与自研安卓端建议继续用原生 geosite:cn / geoip:cn。"
+  }
+}
