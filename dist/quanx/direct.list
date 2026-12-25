@@ -2,7 +2,7 @@
 # source: sources/custom/direct.json
 # note: default policy 'direct'; override via force-policy in Quantumult X
 # desc: 手写直连规则（国内全量由各端 geosite:cn / geoip:cn 处理）。
-# rules: 63
+# rules: 70
 
 host-suffix, home.arpa, direct
 host-suffix, ts.net, direct
@@ -50,6 +50,13 @@ host-suffix, steamchina.com, direct
 host, client-download.steampowered.com, direct
 host, media.steampowered.com, direct
 host, steamcdn-a.akamaihd.net, direct
+host, steampipe.akamaized.net, direct
+host, steampipe-kr.akamaized.net, direct
+host, steampipe-partner.akamaized.net, direct
+host, dl.steam.clngaa.com, direct
+host, st.dl.eccdnx.com, direct
+host, st.dl.bscstorage.net, direct
+host, xz.pphimalayanrt.com, direct
 host-suffix, epicgames.com, direct
 host-suffix, epicgames.dev, direct
 host-suffix, unrealengine.com, direct
