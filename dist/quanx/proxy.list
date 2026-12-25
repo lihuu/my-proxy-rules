@@ -31,7 +31,7 @@ host, registry.ollama.ai, proxy
 host, ip.cx, proxy
 host, ip.net.coffee, proxy
 host-suffix, jetbrains.com, proxy
-host, build.nvdia.com, proxy
+host, build.nvidia.com, proxy
 host-suffix, linear.app, proxy
 host-suffix, apple.com, proxy
 host, store.steampowered.com, proxy
