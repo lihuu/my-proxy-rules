@@ -1,7 +1,7 @@
 # name: adblock-mobile
 # source: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list
 # note: default policy 'reject'; override via force-policy in Quantumult X
-# rules: 997
+# rules: 1013
 
 ip-cidr, 111.20.26.186/32, reject
 ip-cidr, 112.84.130.73/32, reject
@@ -49,6 +49,7 @@ host, ad.iot.360.cn, reject
 host, ad.jia.360.cn, reject
 host, ad.life.360.cn, reject
 host, ad.maoyan.com, reject
+host, ad.nbxskeji.com, reject
 host, ad.partner.gifshow.com, reject
 host, ad.player.baidu.com, reject
 host, ad.qingting.fm, reject
@@ -311,10 +312,12 @@ host, business-api.tiktok.com, reject
 host, c.bidtoolads.com, reject
 host, c.etoolads.cn, reject
 host, c.evidon.com, reject
+host, c.gdt.qq.com, reject
 host, c.gj.qq.com, reject
 host, c.kuaiduizuoye.com, reject
 host, c.sayhi.360.cn, reject
 host, c2.gdt.qq.com, reject
+host, c3.gdt.qq.com, reject
 host, canvas-cdn.gdt.qq.com, reject
 host, catalog.fjwhcbsh.com, reject
 host, cbjs.baidu.com, reject
@@ -713,6 +716,7 @@ host, qzs.gdtimg.com, reject
 host, recmd-cmp.hismarttv.com, reject
 host, recommend-drcn.hms.dbankcloud.cn, reject
 host, report.dxunion.cn, reject
+host, report.shunchangzhixing.com, reject
 host, report.tencentmusic.com, reject
 host, report.tv.kohesport.qq.com, reject
 host, res.hubcloud.com.cn, reject
@@ -744,6 +748,7 @@ host, samsungads.com, reject
 host, saxysec.com, reject
 host, scs.openspeech.cn, reject
 host, sdk-ab-config.qquanquan.com, reject
+host, sdk-adx.shanghailingye.cn, reject
 host, sdk-cache.video.ptqy.gitv.tv, reject
 host, sdk-track.66mobi.com, reject
 host, sdk.1rtb.net, reject
@@ -767,6 +772,7 @@ host, sdkconfig.ad.intl.xiaomi.com, reject
 host, sdkconfig.ad.xiaomi.com, reject
 host, sdkconfig.play.aiseet.atianqi.com, reject
 host, sdkconfig.video.qq.com, reject
+host, sdkg.fancyapi.com, reject
 host, sdklog.zhangyuyidong.cn, reject
 host, sdkoptedge.chinanetcenter.com, reject
 host, sdkreport.e.qq.com, reject
@@ -784,6 +790,7 @@ host, service.changhong.upgrade2.huan.tv, reject
 host, service.vmos.cn, reject
 host, sf16-static.i18n-pglstatp.com, reject
 host, sf3-fe-tos.pglstatp-toutiao.com, reject
+host, sf6-fe-tos.pglstatp-toutiao.com, reject
 host, shihuo-new.log.shihuocdn.cn, reject
 host, shihuo.log.shihuocdn.cn, reject
 host, shouji.sogou.com, reject
@@ -804,6 +811,7 @@ host, stat.dongqiudi.com, reject
 host, stat.y.qq.com, reject
 host, static-s.iqiyi.com, reject
 host, static.ads-twitter.com, reject
+host, static.fancyapi.com, reject
 host, statichf.shihuocdn.cn, reject
 host, statics.woozooo.com, reject
 host, stats.wp.com, reject
@@ -844,6 +852,7 @@ host, tj.b.qq.com, reject
 host, tj.video.qq.com, reject
 host, tk.anythinktech.com, reject
 host, tk.statisticslinks.com, reject
+host, tm.sigmob.cn, reject
 host, tmead.y.qq.com, reject
 host, tmeadcomm.y.qq.com, reject
 host, tmfmazu-wangka.m.qq.com, reject
@@ -880,6 +889,7 @@ host, tracker.gitee.com, reject
 host, tracking-adnet.vivo.com.cn, reject
 host, tracking.miui.com, reject
 host, tracking.rus.miui.com, reject
+host, tstatic.66mobi.com, reject
 host, tuiguang.meitu.com, reject
 host, tvapp.hpplay.cn, reject
 host, tvuser-ch.cedock.com, reject
@@ -895,6 +905,7 @@ host, udcm.yahoo.com, reject
 host, uedas.qidian.com, reject
 host, uhabo.com, reject
 host, ulog-sdk.gifshow.com, reject
+host, ulog-sdk.ksapisrv.com, reject
 host, ulogjs.gifshow.com, reject
 host, ulogs.umeng.com, reject
 host, ulogs.umengcloud.com, reject
@@ -903,6 +914,7 @@ host, umengjmacs.m.taobao.com, reject
 host, umini.shujupie.com, reject
 host, union-mlog.bigda.com, reject
 host, union-record.oss-cn-zhangjiakou.aliyuncs.com, reject
+host, union.eff.qq.com, reject
 host, unityads.unity3d.com, reject
 host, upc.zztfly.com, reject
 host, update.avlyun.sec.miui.com, reject
@@ -916,6 +928,7 @@ host, utoken.umeng.com, reject
 host, v.110route.cn, reject
 host, v.adintl.cn, reject
 host, v.adx.hubcloud.com.cn, reject
+host, v.gdt.qq.com, reject
 host, v1-ad.video.yximgs.com, reject
 host, v2-ad.video.yximgs.com, reject
 host, v2-api-channel-launcher.hismarttv.com, reject
@@ -924,6 +937,7 @@ host, v2.reachmax.cn, reject
 host, v2mi.gdt.qq.com, reject
 host, v3-ad.video.yximgs.com, reject
 host, v3.gdt.qq.com, reject
+host, v3mi.gdt.qq.com, reject
 host, vd6.l.qq.com, reject
 host, vi.l.qq.com, reject
 host, video-ad.sm.cn, reject
@@ -991,6 +1005,8 @@ host-suffix, adintl.cn, reject
 host-suffix, adsmoloco.com, reject
 host-suffix, adx.adwangmai.com, reject
 host-suffix, data.hicloud.com, reject
+host-suffix, fancyapi.com, reject
+host-suffix, pglstatp-toutiao.com, reject
 host-suffix, ubixioe.com, reject
 host-suffix, unityads.unity3d.com, reject
 host-suffix, vlion.cn, reject
